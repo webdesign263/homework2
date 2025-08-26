@@ -1,0 +1,72 @@
+stylesheet.css
+main{
+    padding-bottom: 2rem;
+}
+#main_content{
+    background:100%;
+    background-color: yellow;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:black;
+    overflow:hidden;
+}
+footer{
+    background: auto;
+    background-color: #d3d3d3;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+}
+h1{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:#002147;
+    text-align: center;
+}
+nav{
+    width:80%;
+    height: auto;
+    display:flex;
+    justify-content: space-evenly;
+    background-color:lightgray;
+}
+nav a{
+    text-decoration:underline;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+nav img{
+    width: 10%;
+    padding:10px;
+}
+ul{
+    list-style-type: none;
+    display:flex;
+    flex-direction: row;
+    gap:40px;
+}
+.current{
+    text-transform: uppercase;
+    background-color: lightgray;
+    height:20px;
+}
+.grid{
+    display:grid;
+    grid-template-columns: 40% 40%;
+    column-gap: 7%;
+    row-gap:1%;
+    background-color: yellow;
+    background:auto;
+    overflow:hidden;
+}
+.grid img{
+    width:100%;
+}
+.flex{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background: auto;
+    background-color:yellow;
+}
+a{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:indigo;
+}
